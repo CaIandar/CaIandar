@@ -1,16 +1,12 @@
-## Hi there 👋
+<p align="center">
+  <br>
+  <br>
+  <br>
+  <samp>Hello there.<br> I'm a Jr Software Engineer.</samp>
+  <br>
+  <br>
+</p>
 
-<!--
-**CaIandar/CaIandar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+    <img src="https://cdn.discordapp.com/attachments/1425765435441283157/1425969323444408360/IMG_2558.jpg?ex=68e984eb&is=68e8336b&hm=d23579e312eef724522d66c588878bedcc3732a48a18e860af91ecac1ae891f2&" alt="stats" width="350">
+</p>
